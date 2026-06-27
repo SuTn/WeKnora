@@ -1,0 +1,15 @@
+{
+  "change": "im-customer-kb",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "5511a25c2e394b57349276009a5b36e3c7a47763c1d1b122a06bbc8c88d9ce4d",
+  "files": [
+    { "path": "openspec/changes/im-customer-kb/proposal.md", "sha256": "1e90fd2ddf3ba158d8edfb1769c7d4ca2f62ca4c62df39bf3fffa22ecb954580" },
+    { "path": "openspec/changes/im-customer-kb/design.md", "sha256": "8a4349a60959a7669386c716a2ab2427a640890cefceaef9d9d7205130729c3c" },
+    { "path": "openspec/changes/im-customer-kb/tasks.md", "sha256": "256ee1f1fd47cd27024cb9c294c1d99dafe77fc6ed352eeeda9a14378a1f808f" },
+    { "path": "openspec/changes/im-customer-kb/specs/customer-scoped-retrieval/spec.md", "sha256": "c6a7d7c84b51232aeaf260c2d6823c6b12aff0b44069a787bebe587b9be01e11" },
+    { "path": "openspec/changes/im-customer-kb/specs/whatsapp-data-source/spec.md", "sha256": "2a6edee342815f9e1165c87917fab05f9fa2af13202ba0879166be7448e7994b" }
+  ]
+}
